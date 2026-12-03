@@ -36,6 +36,15 @@ export default function SiteFooter() {
           >
             shouldiuse.io
           </a>
+          {" · "}
+          <a
+            href="https://dripdm.com"
+            className="font-medium underline-offset-2 hover:underline"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            dripdm.com
+          </a>
         </p>
         <SourceLinks ids={["quran-4-13", "islamqa-10447"]} />
       </div>
